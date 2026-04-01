@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<meta name="description" content="Alaa Store - Modern fashion for men & women. Discover your style.">
+<meta name="keywords" content="Alaa Store, fashion, clothing, men, women, style">
+<meta name="author" content="Alaa Store">
+
+<title>Alaa Store | Home</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Alaa Store</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <div class="cart-icon">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cart-count">0</span>
+    </div>
+
+    <div class="mobile-menu-icon" id="menuBtn">
+      <i class="fa fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+  <h1>Your Style Starts Here</h1>
+<p>Explore our perfumes,nails,body_splish and amazing accessories</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="featured">
+  <div class="container">
+    <h2 class="section-title"></h2>
+    <div class="products-grid" id="featuredProducts"></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us">
+  <div class="container">
+    <div class="features">
+
+      <div class="feature">
+        <i class="fa-solid fa-truck"></i>
+        <p>Fast Delivery</p>
+      </div>
+
+      <div class="feature">
+        <i class="fa-solid fa-rotate-left"></i>
+        <p>Easy Returns</p>
+      </div>
+
+      <div class="feature">
+        <i class="fa-solid fa-lock"></i>
+        <p>Secure Payment</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- About -->
+    <div class="footer-section about">
+      <h3>Alaa Store</h3>
+      <p>Your destination for modern fashion. Trendy styles for men and women delivered with fast shipping and secure payment.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-section contact">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Cairo, Egypt</p>
+      <p><i class="fa-solid fa-phone"></i> +20 123 456 789</p>
+      <p><i class="fa-solid fa-envelope"></i> support@alaastore.com</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-section social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 Alaa Store. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+
+<script>
+  // Mobile Menu
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+  };
+
+  // Filter + redirect
+  function filterAndGo(category){
+    localStorage.setItem("filter", category);
+    window.location.href = "products.html";
+  }
+</script>
+
+</body>
+</html>
